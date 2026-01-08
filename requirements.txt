@@ -1,0 +1,32 @@
+# Pin Werkzeug and Flask for compatibility with modern Python
+Werkzeug==3.1.4
+Flask==3.1.0
+Flask-SQLAlchemy==3.1.1
+psycopg2-binary==2.9.9; platform_system != "Windows"
+psycopg[binary]==3.3.2; platform_system == "Windows"
+python-dotenv==0.20.0
+
+# Runtime tools
+gunicorn==20.1.0
+honcho==1.1.0
+
+# Code quality
+pylint==2.14.0
+flake8==4.0.1
+black==22.3.0
+
+# Testing dependencies
+pytest==7.4.3
+pytest-cov==4.1.0
+factory-boy==2.12.0
+
+# Code Coverage
+coverage==6.3.2
+codecov==2.1.13
+
+# Utilities
+httpie==3.2.1
+
+# Security
+Flask-Talisman
+Flask-Cors
